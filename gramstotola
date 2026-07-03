@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="index, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Grams to Tola Converter - Fast, Accurate, Free Online Tool for Gold & Silver Weight Conversion. Instant results with formula and examples.">
+  <meta name="keywords" content="grams to tola, tola converter, gold weight converter, grams to tola calculator, gold measurement tool">
+
+  <title>Grams to Tola Converter - Fast & Accurate Tool</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#0b1220;
+      color:#fff;
+      line-height:1.6;
+    }
+
+    header{
+      background:#111827;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    header h1{
+      color:#facc15;
+      font-size:22px;
+    }
+
+    nav a{
+      color:#fff;
+      margin-left:18px;
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    nav a:hover{
+      color:#facc15;
+    }
+
+    .hero{
+      text-align:center;
+      padding:90px 20px;
+      background:linear-gradient(135deg,#1e3a8a,#0b1220);
+    }
+
+    .hero h2{
+      font-size:44px;
+      color:#facc15;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      max-width:750px;
+      margin:auto;
+      font-size:18px;
+      color:#cbd5e1;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 30px;
+      background:#facc15;
+      color:#000;
+      font-weight:bold;
+      text-decoration:none;
+      border-radius:6px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#eab308;
+    }
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:40px 20px;
+    }
+
+    h3{
+      color:#facc15;
+      margin-top:35px;
+      font-size:24px;
+    }
+
+    p{
+      color:#e2e8f0;
+    }
+
+    ul{
+      margin-top:10px;
+      padding-left:20px;
+    }
+
+    ul li{
+      margin-bottom:8px;
+    }
+
+    .box{
+      background:#111827;
+      padding:20px;
+      border-radius:10px;
+      margin-top:20px;
+      border:1px solid #1f2937;
+    }
+
+    .faq{
+      margin-top:20px;
+    }
+
+    .faq h4{
+      color:#facc15;
+      margin-bottom:5px;
+    }
+
+    footer{
+      background:#111827;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    footer a{
+      color:#facc15;
+      text-decoration:none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Grams to Tola</h1>
+  <nav>
+    <a href="#intro">Intro</a>
+    <a href="#formula">Formula</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Grams to Tola Converter</h2>
+  <p>
+    Fast, Accurate aur Free Online Calculator jo aap ko seconds mein grams ko tola mein convert karke deta hai.
+    Gold aur silver traders ke liye perfect tool.
+  </p>
+
+  <a class="btn" href="https://gramstotola.com/">Convert Now</a>
+</section>
+
+<div class="container">
+
+  <section id="intro">
+    <h3>Introduction</h3>
+    <p>
+      Gold, silver aur jewelry trading mein weight conversion bohat important role play karta hai.
+      Different countries different units use karti hain, jisme grams aur tola sab se zyada common units hain.
+      Grams international standard hai jabke tola South Asia (Pakistan, India, Bangladesh, Nepal) mein widely use hota hai.
+    </p>
+
+    <div class="box">
+      Ek reliable Grams to Tola Converter aap ka time bachata hai aur manual calculation errors ko avoid karta hai.
+    </div>
+
+    <h3>What is Gram?</h3>
+    <p>
+      Gram metric system ka basic unit hai jo duniya bhar mein use hota hai. Is ka use choti weights measure karne ke liye hota hai jaise gold, medicines aur food items.
+      Gold industry mein bhi gram ek trusted standard unit hai.
+    </p>
+
+    <h3>What is Tola?</h3>
+    <p>
+      Tola ek traditional South Asian unit hai jo specially gold aur silver measurement mein use hota hai.
+    </p>
+
+    <div class="box">
+      <b>1 Tola = 11.6638038 Grams</b>
+    </div>
+  </section>
+
+  <section id="formula">
+    <h3>Conversion Formula</h3>
+    <p><b>Tola = Grams ÷ 11.6638038</b></p>
+
+    <h3>Examples</h3>
+    <ul>
+      <li>5 grams = 0.428 tola</li>
+      <li>10 grams = 0.857 tola</li>
+      <li>25 grams = 2.143 tola</li>
+      <li>50 grams = 4.287 tola</li>
+      <li>100 grams = 8.574 tola</li>
+      <li>250 grams = 21.437 tola</li>
+    </ul>
+  </section>
+
+  <section id="benefits">
+    <h3>Benefits of Using Grams to Tola Converter</h3>
+    <ul>
+      <li>Instant aur accurate results</li>
+      <li>Manual calculation ki zarurat nahi</li>
+      <li>Mobile friendly design</li>
+      <li>100% free tool</li>
+      <li>Gold traders ke liye helpful</li>
+      <li>Beginner friendly interface</li>
+    </ul>
+
+    <h3>Who Can Use This Tool?</h3>
+    <ul>
+      <li>Jewelry shop owners</li>
+      <li>Gold buyers & sellers</li>
+      <li>Silver traders</li>
+      <li>Investors</li>
+      <li>Students</li>
+      <li>General users</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Why This Tool is Important?</h3>
+    <p>
+      Market mein gold prices frequently change hoti hain, is liye accurate conversion bohat zaroori hota hai.
+      Small mistake bhi profit ya loss ka reason ban sakti hai.
+    </p>
+
+    <div class="box">
+      Ye tool aap ko real-time accuracy deta hai aur trading ko easy banata hai.
+    </div>
+  </section>
+
+  <section id="faq">
+    <h3>Frequently Asked Questions (FAQ)</h3>
+
+    <div class="faq">
+      <h4>Q1: 1 tola kitne grams hota hai?</h4>
+      <p>1 tola = 11.6638038 grams hota hai.</p>
+    </div>
+
+    <div class="faq">
+      <h4>Q2: Kya ye tool free hai?</h4>
+      <p>Ji haan, ye tool bilkul free hai aur kisi signup ki zarurat nahi.</p>
+    </div>
+
+    <div class="faq">
+      <h4>Q3: Kya ye mobile pe work karta hai?</h4>
+      <p>Haan, ye fully mobile responsive tool hai.</p>
+    </div>
+
+    <div class="faq">
+      <h4>Q4: Kya results accurate hain?</h4>
+      <p>Ji haan, conversion formula 100% accurate hai.</p>
+    </div>
+  </section>
+
+  <section>
+    <h3>Final Thoughts</h3>
+    <p>
+      Agar aap gold ya silver business se related hain to Grams to Tola Converter aap ke liye bohat essential tool hai.
+      Ye aap ka time bachata hai aur calculation errors ko eliminate karta hai.
+    </p>
+
+    <div class="box">
+      Professional traders aur beginners dono ke liye ye tool best solution hai.
+    </div>
+  </section>
+
+</div>
+
+<footer id="contact">
+  <p>© 2026 Grams to Tola Converter. All Rights Reserved.</p>
+  <p>
+    Visit Official Website:
+    <a href="https://gramstotola.com/">grams to tola converter</a>
+  </p>
+</footer>
+
+</body>
+</html>
